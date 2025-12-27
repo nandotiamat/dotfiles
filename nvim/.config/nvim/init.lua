@@ -15,7 +15,8 @@ vim.opt.termguicolors = true
 -- empty setup using defaults
 require("nvim-tree").setup()
 
-vim.keymap.set('n', '<Leader>e', ":NvimTreeToggle<cr>")
+vim.keymap.set('n', '<leader>t', ":NvimTreeToggle<cr>")
+vim.keymap.set('n', '<leader>f', ":NvimTreeFocus<cr>")
 -- Telescope
 
 local builtin = require('telescope.builtin')
@@ -29,3 +30,4 @@ vim.keymap.set('n', 'gd', vim.lsp.buf.definition, {})
 vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, {})
 vim.keymap.set('n', 'gi', vim.lsp.buf.implementation, {})
 vim.keymap.set('n', 'F', vim.lsp.buf.format, {})
+vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float, {})
